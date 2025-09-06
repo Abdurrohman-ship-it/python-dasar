@@ -1,0 +1,1 @@
+print("C:\\Users\\LOQ\\Downloads\\Sertifikat code.jpg")
